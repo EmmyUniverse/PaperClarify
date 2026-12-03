@@ -169,15 +169,15 @@ python -m unittest discover -s tests -v
 
 ## 팀 기여
 
-- **A (Dataset & Evaluation):**
+- **A: 이은하 (Dataset & Evaluation):**
   - 데이터 템플릿과 예시를 만들고, AI 초안 50개를 전수 검수·수정해 확정하고 정답을 판단했습니다.
   - 검증·분할 코드와 공통 평가 모듈(`evaluate.py`)을 구현했습니다.
   - 초기 결과의 오류를 분류했고, 최종 결과를 검증해 표·그래프·결과 분석 문서를 작성했습니다.
-- **B (Baseline & Experiment):**
+- **B: 강태우 (Baseline & Experiment):**
   - 실험 환경, LLM 클라이언트, Baseline(상용·로컬)과 공통 실행기를 구현했습니다.
   - Dev와 Test의 모든 실험을 실행하고 비교표를 만들었습니다.
   - GitHub 공개를 준비했습니다.
-- **C (Agent & Improvement):**
+- **C: 이아윤 (Agent & Improvement):**
   - IG 계산 모듈과 IG 기반 Improved Agent 2종(`ig_base_v1`, `ig_filter_llm_v1`)을 설계·구현했습니다.
   - Dev 실패 분석으로 Action Item을 도출했고, 개선 효과 검토와 발표 자료 통합을 맡았습니다.
 
