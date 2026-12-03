@@ -1,0 +1,54 @@
+[
+  {
+    "id": "SAMPLE_001",
+    "query": "병리 이미지 분석에 활용할 VLM 논문을 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {"task": "report_generation", "image": "WSI"},
+    "candidate_intents": [
+      {"task": "report_generation", "image": "WSI"},
+      {"task": "classification", "image": "WSI"},
+      {"task": "vqa", "image": "patch"},
+      {"task": "report_generation", "image": "patch"}
+    ],
+    "candidate_questions": [
+      {"id": "Q1", "slot": "task", "text": "어떤 연구 Task인가요?"},
+      {"id": "Q2", "slot": "image", "text": "WSI와 Patch 중 무엇인가요?"}
+    ],
+    "best_questions": ["Q1"],
+    "unnecessary_questions": [],
+    "split": "sample"
+  },
+  {
+    "id": "SAMPLE_002",
+    "query": "개체 연결(Entity Linking) 논문을 찾아줘.",
+    "ambiguity_type": "domain",
+    "ground_truth_intent": {"domain": "biomedical", "task": "entity_linking"},
+    "candidate_intents": [
+      {"domain": "biomedical", "task": "entity_linking"},
+      {"domain": "news", "task": "entity_linking"},
+      {"domain": "scientific_paper", "task": "entity_linking"}
+    ],
+    "candidate_questions": [
+      {"id": "Q1", "slot": "task", "text": "어떤 과제의 논문을 찾으시나요?"},
+      {"id": "Q2", "slot": "domain", "text": "어떤 분야의 텍스트를 다루나요? (의생명, 뉴스, 학술 논문 등)"}
+    ],
+    "best_questions": ["Q2"],
+    "unnecessary_questions": ["Q1"],
+    "split": "sample"
+  },
+  {
+    "id": "SAMPLE_003",
+    "query": "2024년 이후 발표된 한국어 법률 판례 요약 데이터셋 논문을 찾아줘.",
+    "ambiguity_type": "unambiguous",
+    "ground_truth_intent": {"task": "summarization", "domain": "legal_case", "language": "korean", "paper_type": "dataset", "period": "after_2024"},
+    "candidate_intents": [
+      {"task": "summarization", "domain": "legal_case", "language": "korean", "paper_type": "dataset", "period": "after_2024"}
+    ],
+    "candidate_questions": [
+      {"id": "Q1", "slot": "language", "text": "어떤 언어의 데이터셋인가요?"}
+    ],
+    "best_questions": ["STOP"],
+    "unnecessary_questions": ["Q1"],
+    "split": "sample"
+  }
+]

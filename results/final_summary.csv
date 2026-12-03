@@ -1,0 +1,5 @@
+condition,run_dir,n_cases,n_valid,n_failure,n_correct,accuracy,diff_accuracy_pp_vs_baseline,n_unnecessary,uqr,avg_ig,ig_denominator
+Baseline (gpt-6-luna),results/test/baseline,30,30,0,27,0.9,0.0,0,0.0,1.4497,30
+"Baseline local (Qwen3-4B, aux.)",results/test/baseline_local,30,30,0,23,0.7667,-13.3,2,0.0667,1.3461,30
+Improved ig_base_v1,results/test/improved,30,30,0,26,0.8667,-3.3,0,0.0,1.5553,30
+Improved hybrid ig_filter_llm_v1,results/test/improved_hybrid,30,30,0,28,0.9333,3.3,0,0.0,1.4664,30

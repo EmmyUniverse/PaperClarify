@@ -1,0 +1,32 @@
+PaperClarify — validation & split report
+generated: 2026-11-24T14:46:55
+source: data/evaluation_50.json
+source sha256: c6ced6bd5a3e8776f3cd428519c0acc4a0a36b2145532fb711fcf62acc1be4be
+
+Validation of data/evaluation_50.json
+  cases: 50
+  type counts: domain=8, task=8, method=8, constraint=8, multiple=12, unambiguous=6
+  errors: 0
+  warnings: 0
+  result: PASS
+
+Split
+  seed: 42
+  dev size: 20, test size: 30
+  rounding: largest-remainder method on dev_size*n_type/N (ties by spec type order)
+  procedure: per type in spec order, sort IDs, shuffle with one random.Random(seed), first quota -> dev
+  distribution:
+  type         total   dev  test  dev_exact
+  domain           8     3     5       3.20
+  task             8     3     5       3.20
+  method           8     3     5       3.20
+  constraint       8     3     5       3.20
+  multiple        12     5     7       4.80
+  unambiguous      6     3     3       2.40
+  all             50    20    30
+
+  development ids (20): EVAL_004, EVAL_005, EVAL_007, EVAL_011, EVAL_012, EVAL_016, EVAL_019, EVAL_020, EVAL_022, EVAL_025, EVAL_026, EVAL_027, EVAL_034, EVAL_036, EVAL_038, EVAL_043, EVAL_044, EVAL_046, EVAL_047, EVAL_049
+  test ids (30): EVAL_001, EVAL_002, EVAL_003, EVAL_006, EVAL_008, EVAL_009, EVAL_010, EVAL_013, EVAL_014, EVAL_015, EVAL_017, EVAL_018, EVAL_021, EVAL_023, EVAL_024, EVAL_028, EVAL_029, EVAL_030, EVAL_031, EVAL_032, EVAL_033, EVAL_035, EVAL_037, EVAL_039, EVAL_040, EVAL_041, EVAL_042, EVAL_045, EVAL_048, EVAL_050
+
+outputs: data\development_20.json, data\test_30.json
+note: test set is held out until code/config are frozen (PROJECT_SPEC §3).

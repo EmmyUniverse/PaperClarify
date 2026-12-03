@@ -1,0 +1,20 @@
+[
+  {
+    "id": "EVAL_000",
+    "query": "<사용자의 논문 검색 요청 문장>",
+    "ambiguity_type": "<domain | task | method | constraint | multiple | unambiguous>",
+    "ground_truth_intent": {"<slot_a>": "<value>", "<slot_b>": "<value>"},
+    "candidate_intents": [
+      {"<slot_a>": "<value_1>", "<slot_b>": "<value>"},
+      {"<slot_a>": "<value_2>", "<slot_b>": "<value>"},
+      {"<slot_a>": "<value_3>", "<slot_b>": "<value>"}
+    ],
+    "candidate_questions": [
+      {"id": "Q1", "slot": "<slot_a>", "text": "<slot_a 값을 묻는 질문>"},
+      {"id": "Q2", "slot": "<slot_b>", "text": "<slot_b 값을 묻는 질문>"}
+    ],
+    "best_questions": ["<Q 아이디 또는 STOP, 복수 허용>"],
+    "unnecessary_questions": ["<이미 제공된 정보를 다시 묻는 Q 아이디>"],
+    "split": "unassigned"
+  }
+]

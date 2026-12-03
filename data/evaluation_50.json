@@ -1,0 +1,2352 @@
+[
+  {
+    "id": "EVAL_001",
+    "query": "텍스트 요약에 관한 최신 논문 찾아줘.",
+    "ambiguity_type": "domain",
+    "ground_truth_intent": {
+      "domain": "dialogue",
+      "task": "summarization",
+      "summary_type": "abstractive"
+    },
+    "candidate_intents": [
+      {
+        "domain": "news",
+        "task": "summarization",
+        "summary_type": "abstractive"
+      },
+      {
+        "domain": "scientific_paper",
+        "task": "summarization",
+        "summary_type": "abstractive"
+      },
+      {
+        "domain": "dialogue",
+        "task": "summarization",
+        "summary_type": "abstractive"
+      },
+      {
+        "domain": "legal",
+        "task": "summarization",
+        "summary_type": "extractive"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "domain",
+        "text": "어떤 분야의 문서를 요약하려고 하시나요? (뉴스, 논문, 대화, 법률 등)"
+      },
+      {
+        "id": "Q3",
+        "slot": "summary_type",
+        "text": "추출 요약과 생성 요약 중 어떤 방식인가요?"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_002",
+    "query": "개체명 인식 성능을 높인 논문을 찾아줘.",
+    "ambiguity_type": "domain",
+    "ground_truth_intent": {
+      "domain": "biomedical",
+      "task": "ner"
+    },
+    "candidate_intents": [
+      {
+        "domain": "biomedical",
+        "task": "ner"
+      },
+      {
+        "domain": "financial",
+        "task": "ner"
+      },
+      {
+        "domain": "social_media",
+        "task": "ner"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "domain",
+        "text": "어떤 분야의 텍스트에서 개체명을 인식하려고 하시나요?"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_003",
+    "query": "그래프 신경망을 응용한 논문 추천해줘.",
+    "ambiguity_type": "domain",
+    "ground_truth_intent": {
+      "domain": "traffic",
+      "method": "gnn"
+    },
+    "candidate_intents": [
+      {
+        "domain": "molecule",
+        "method": "gnn"
+      },
+      {
+        "domain": "social_network",
+        "method": "gnn"
+      },
+      {
+        "domain": "traffic",
+        "method": "gnn"
+      },
+      {
+        "domain": "recommender_system",
+        "method": "gnn"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "domain",
+        "text": "어떤 응용 분야에 GNN을 적용한 논문을 찾으시나요? (분자, 소셜 네트워크, 교통, 추천 등)"
+      },
+      {
+        "id": "Q2",
+        "slot": "method",
+        "text": "어떤 방법론을 사용한 논문인가요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_004",
+    "query": "이상 탐지 논문을 찾고 있어.",
+    "ambiguity_type": "domain",
+    "ground_truth_intent": {
+      "domain": "network_security",
+      "task": "anomaly_detection",
+      "data_type": "time_series"
+    },
+    "candidate_intents": [
+      {
+        "domain": "manufacturing",
+        "task": "anomaly_detection",
+        "data_type": "image"
+      },
+      {
+        "domain": "network_security",
+        "task": "anomaly_detection",
+        "data_type": "time_series"
+      },
+      {
+        "domain": "finance",
+        "task": "anomaly_detection",
+        "data_type": "time_series"
+      },
+      {
+        "domain": "medical_imaging",
+        "task": "anomaly_detection",
+        "data_type": "image"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "data_type",
+        "text": "이미지와 시계열 중 어떤 데이터를 다루나요?"
+      },
+      {
+        "id": "Q3",
+        "slot": "domain",
+        "text": "어떤 분야의 이상 탐지인가요? (제조, 네트워크 보안, 금융, 의료 영상 등)"
+      }
+    ],
+    "best_questions": [
+      "Q3"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_005",
+    "query": "강화학습으로 제어 문제를 푼 논문 찾아줘.",
+    "ambiguity_type": "domain",
+    "ground_truth_intent": {
+      "domain": "robotics",
+      "method": "reinforcement_learning"
+    },
+    "candidate_intents": [
+      {
+        "domain": "robotics",
+        "method": "reinforcement_learning"
+      },
+      {
+        "domain": "autonomous_driving",
+        "method": "reinforcement_learning"
+      },
+      {
+        "domain": "energy_grid",
+        "method": "reinforcement_learning"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "method",
+        "text": "어떤 학습 방법을 사용한 논문인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "domain",
+        "text": "어떤 시스템의 제어 문제인가요? (로봇, 자율주행, 전력망 등)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_006",
+    "query": "시계열 예측 논문을 알려줘.",
+    "ambiguity_type": "domain",
+    "ground_truth_intent": {
+      "domain": "electricity_load",
+      "period": "after_2023",
+      "task": "forecasting"
+    },
+    "candidate_intents": [
+      {
+        "domain": "weather",
+        "period": "before_2015",
+        "task": "forecasting"
+      },
+      {
+        "domain": "weather",
+        "period": "2020_2022",
+        "task": "forecasting"
+      },
+      {
+        "domain": "electricity_load",
+        "period": "2015_2019",
+        "task": "forecasting"
+      },
+      {
+        "domain": "electricity_load",
+        "period": "after_2023",
+        "task": "forecasting"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "period",
+        "text": "어느 시기의 논문을 찾으시나요? (2015년 이전, 2015~2019년, 2020~2022년, 2023년 이후)"
+      },
+      {
+        "id": "Q2",
+        "slot": "domain",
+        "text": "어떤 데이터의 시계열을 예측하려고 하시나요? (날씨, 전력 수요)"
+      },
+      {
+        "id": "Q3",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q3"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_007",
+    "query": "저자원 언어 기계 번역 논문 찾아줘.",
+    "ambiguity_type": "domain",
+    "ground_truth_intent": {
+      "domain": "conversational",
+      "resource": "low_resource",
+      "task": "machine_translation"
+    },
+    "candidate_intents": [
+      {
+        "domain": "general_news",
+        "resource": "low_resource",
+        "task": "machine_translation"
+      },
+      {
+        "domain": "biomedical",
+        "resource": "low_resource",
+        "task": "machine_translation"
+      },
+      {
+        "domain": "conversational",
+        "resource": "low_resource",
+        "task": "machine_translation"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "resource",
+        "text": "저자원 언어와 고자원 언어 중 어떤 언어를 대상으로 하나요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "domain",
+        "text": "어떤 분야의 텍스트를 번역하려고 하시나요? (뉴스, 의료, 대화체 등)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_008",
+    "query": "음성 인식 논문을 찾아줘.",
+    "ambiguity_type": "domain",
+    "ground_truth_intent": {
+      "domain": "meeting",
+      "task": "asr"
+    },
+    "candidate_intents": [
+      {
+        "domain": "medical_dictation",
+        "task": "asr"
+      },
+      {
+        "domain": "call_center",
+        "task": "asr"
+      },
+      {
+        "domain": "meeting",
+        "task": "asr"
+      },
+      {
+        "domain": "children_speech",
+        "task": "asr"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "domain",
+        "text": "어떤 환경의 음성을 인식하려고 하시나요? (의료 기록, 콜센터, 회의, 아동 음성 등)"
+      },
+      {
+        "id": "Q2",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_009",
+    "query": "LLM을 의료 분야에 적용한 논문 찾아줘.",
+    "ambiguity_type": "task",
+    "ground_truth_intent": {
+      "task": "qa",
+      "domain": "medical",
+      "data_language": "english"
+    },
+    "candidate_intents": [
+      {
+        "task": "qa",
+        "domain": "medical",
+        "data_language": "english"
+      },
+      {
+        "task": "summarization",
+        "domain": "medical",
+        "data_language": "english"
+      },
+      {
+        "task": "diagnosis_prediction",
+        "domain": "medical",
+        "data_language": "english"
+      },
+      {
+        "task": "report_generation",
+        "domain": "medical",
+        "data_language": "korean"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "domain",
+        "text": "어떤 분야에 적용한 논문인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "data_language",
+        "text": "어떤 언어의 의료 데이터를 사용하나요? (영어, 한국어)"
+      },
+      {
+        "id": "Q3",
+        "slot": "task",
+        "text": "어떤 과제에 LLM을 적용한 논문인가요? (질의응답, 요약, 진단 예측, 보고서 생성 등)"
+      }
+    ],
+    "best_questions": [
+      "Q3"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_010",
+    "query": "법률 문서를 다루는 NLP 논문 찾아줘.",
+    "ambiguity_type": "task",
+    "ground_truth_intent": {
+      "task": "contract_review",
+      "domain": "legal"
+    },
+    "candidate_intents": [
+      {
+        "task": "case_retrieval",
+        "domain": "legal"
+      },
+      {
+        "task": "judgment_prediction",
+        "domain": "legal"
+      },
+      {
+        "task": "contract_review",
+        "domain": "legal"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "domain",
+        "text": "어떤 분야의 문서인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "task",
+        "text": "법률 문서로 어떤 과제를 하시나요? (판례 검색, 판결 예측, 계약서 검토 등)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_011",
+    "query": "위성 영상에 딥러닝을 적용한 논문 찾아줘.",
+    "ambiguity_type": "task",
+    "ground_truth_intent": {
+      "task": "change_detection",
+      "data": "satellite_image"
+    },
+    "candidate_intents": [
+      {
+        "task": "segmentation",
+        "data": "satellite_image"
+      },
+      {
+        "task": "change_detection",
+        "data": "satellite_image"
+      },
+      {
+        "task": "object_detection",
+        "data": "satellite_image"
+      },
+      {
+        "task": "classification",
+        "data": "satellite_image"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "data",
+        "text": "어떤 영상을 대상으로 하나요? (위성 영상, 의료 영상, 자연 이미지 등)"
+      },
+      {
+        "id": "Q2",
+        "slot": "task",
+        "text": "위성 영상으로 어떤 과제를 하시나요? (분할, 변화 탐지, 객체 탐지, 분류 등)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_012",
+    "query": "코드를 다루는 언어모델 논문 찾아줘.",
+    "ambiguity_type": "task",
+    "ground_truth_intent": {
+      "task": "bug_detection",
+      "programming_language": "java",
+      "data": "source_code"
+    },
+    "candidate_intents": [
+      {
+        "task": "code_generation",
+        "programming_language": "python",
+        "data": "source_code"
+      },
+      {
+        "task": "code_generation",
+        "programming_language": "javascript",
+        "data": "source_code"
+      },
+      {
+        "task": "bug_detection",
+        "programming_language": "java",
+        "data": "source_code"
+      },
+      {
+        "task": "bug_detection",
+        "programming_language": "c_cpp",
+        "data": "source_code"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "programming_language",
+        "text": "어떤 프로그래밍 언어를 다루나요? (Python, JavaScript, Java, C/C++)"
+      },
+      {
+        "id": "Q2",
+        "slot": "data",
+        "text": "어떤 형태의 데이터를 다루나요? (소스 코드, 자연어 텍스트, 이미지 등)"
+      },
+      {
+        "id": "Q3",
+        "slot": "task",
+        "text": "코드로 어떤 과제를 하시나요? (코드 생성, 버그 탐지)"
+      }
+    ],
+    "best_questions": [
+      "Q3"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_013",
+    "query": "소셜 미디어 데이터를 분석한 NLP 논문 찾아줘.",
+    "ambiguity_type": "task",
+    "ground_truth_intent": {
+      "task": "fake_news_detection",
+      "domain": "social_media"
+    },
+    "candidate_intents": [
+      {
+        "task": "sentiment_analysis",
+        "domain": "social_media"
+      },
+      {
+        "task": "fake_news_detection",
+        "domain": "social_media"
+      },
+      {
+        "task": "hate_speech_detection",
+        "domain": "social_media"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "domain",
+        "text": "어떤 출처의 데이터를 분석하나요? (소셜 미디어, 뉴스, 학술 문헌 등)"
+      },
+      {
+        "id": "Q2",
+        "slot": "task",
+        "text": "어떤 분석 과제인가요? (감성 분석, 가짜 뉴스 탐지, 혐오 표현 탐지 등)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_014",
+    "query": "단백질 관련 딥러닝 논문 찾아줘.",
+    "ambiguity_type": "task",
+    "ground_truth_intent": {
+      "task": "binding_prediction",
+      "domain": "protein"
+    },
+    "candidate_intents": [
+      {
+        "task": "structure_prediction",
+        "domain": "protein"
+      },
+      {
+        "task": "protein_design",
+        "domain": "protein"
+      },
+      {
+        "task": "binding_prediction",
+        "domain": "protein"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "어떤 과제인가요? (구조 예측, 단백질 설계, 결합 예측 등)"
+      },
+      {
+        "id": "Q2",
+        "slot": "domain",
+        "text": "어떤 생체 분자를 대상으로 하나요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_015",
+    "query": "학생 데이터를 활용한 교육 분야 AI 논문 찾아줘.",
+    "ambiguity_type": "task",
+    "ground_truth_intent": {
+      "task": "automated_essay_scoring",
+      "domain": "education",
+      "level": "k12"
+    },
+    "candidate_intents": [
+      {
+        "task": "knowledge_tracing",
+        "domain": "education",
+        "level": "k12"
+      },
+      {
+        "task": "dropout_prediction",
+        "domain": "education",
+        "level": "university"
+      },
+      {
+        "task": "automated_essay_scoring",
+        "domain": "education",
+        "level": "k12"
+      },
+      {
+        "task": "learning_path_recommendation",
+        "domain": "education",
+        "level": "k12"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "level",
+        "text": "초중고와 대학 중 어떤 교육 단계인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "domain",
+        "text": "어떤 분야의 연구인가요?"
+      },
+      {
+        "id": "Q3",
+        "slot": "task",
+        "text": "어떤 과제인가요? (지식 추적, 중도 탈락 예측, 에세이 자동 채점, 학습 경로 추천 등)"
+      }
+    ],
+    "best_questions": [
+      "Q3"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_016",
+    "query": "대화형 추천 시스템 논문 찾아줘.",
+    "ambiguity_type": "task",
+    "ground_truth_intent": {
+      "task": "preference_elicitation",
+      "setting": "conversational_recommendation"
+    },
+    "candidate_intents": [
+      {
+        "task": "preference_elicitation",
+        "setting": "conversational_recommendation"
+      },
+      {
+        "task": "response_generation",
+        "setting": "conversational_recommendation"
+      },
+      {
+        "task": "evaluation",
+        "setting": "conversational_recommendation"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "대화형 추천의 어떤 부분을 다루는 논문인가요? (선호 파악 질문, 응답 생성, 평가 방법 등)"
+      },
+      {
+        "id": "Q2",
+        "slot": "setting",
+        "text": "어떤 형태의 추천 시스템인가요? (대화형, 순차 추천, 협업 필터링 등)"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_017",
+    "query": "리뷰 데이터로 감성 분석한 논문 찾아줘.",
+    "ambiguity_type": "method",
+    "ground_truth_intent": {
+      "method": "llm_prompting",
+      "task": "sentiment_analysis",
+      "data": "review"
+    },
+    "candidate_intents": [
+      {
+        "method": "lexicon_based",
+        "task": "sentiment_analysis",
+        "data": "review"
+      },
+      {
+        "method": "fine_tuned_plm",
+        "task": "sentiment_analysis",
+        "data": "review"
+      },
+      {
+        "method": "llm_prompting",
+        "task": "sentiment_analysis",
+        "data": "review"
+      },
+      {
+        "method": "graph_based",
+        "task": "sentiment_analysis",
+        "data": "review"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "data",
+        "text": "어떤 종류의 텍스트 데이터를 사용하나요? (리뷰, 소셜 미디어, 뉴스 등)"
+      },
+      {
+        "id": "Q2",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      },
+      {
+        "id": "Q3",
+        "slot": "method",
+        "text": "어떤 방법론의 논문을 찾으시나요? (감성 사전, 사전학습 모델 파인튜닝, LLM 프롬프팅, 그래프 기반 등)"
+      }
+    ],
+    "best_questions": [
+      "Q3"
+    ],
+    "unnecessary_questions": [
+      "Q1",
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_018",
+    "query": "문서 검색 성능을 개선한 논문 찾아줘.",
+    "ambiguity_type": "method",
+    "ground_truth_intent": {
+      "method": "dense_retrieval",
+      "task": "document_retrieval",
+      "domain": "open_domain"
+    },
+    "candidate_intents": [
+      {
+        "method": "dense_retrieval",
+        "task": "document_retrieval",
+        "domain": "open_domain"
+      },
+      {
+        "method": "sparse_retrieval",
+        "task": "document_retrieval",
+        "domain": "open_domain"
+      },
+      {
+        "method": "reranking",
+        "task": "document_retrieval",
+        "domain": "open_domain"
+      },
+      {
+        "method": "query_expansion",
+        "task": "document_retrieval",
+        "domain": "biomedical"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "method",
+        "text": "어떤 방식의 개선인가요? (Dense 검색, Sparse 검색, 재순위화, 질의 확장 등)"
+      },
+      {
+        "id": "Q2",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      },
+      {
+        "id": "Q3",
+        "slot": "domain",
+        "text": "일반 웹 문서와 의생명 문서 중 어떤 쪽인가요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_019",
+    "query": "의료 영상 분할 논문 찾아줘.",
+    "ambiguity_type": "method",
+    "ground_truth_intent": {
+      "method": "foundation_model",
+      "task": "segmentation",
+      "domain": "medical_imaging"
+    },
+    "candidate_intents": [
+      {
+        "method": "cnn_unet",
+        "task": "segmentation",
+        "domain": "medical_imaging"
+      },
+      {
+        "method": "transformer",
+        "task": "segmentation",
+        "domain": "medical_imaging"
+      },
+      {
+        "method": "foundation_model",
+        "task": "segmentation",
+        "domain": "medical_imaging"
+      },
+      {
+        "method": "diffusion",
+        "task": "segmentation",
+        "domain": "medical_imaging"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "method",
+        "text": "어떤 모델 계열의 방법을 찾으시나요? (U-Net 등 CNN, Transformer, SAM 등 파운데이션 모델, Diffusion)"
+      },
+      {
+        "id": "Q2",
+        "slot": "domain",
+        "text": "어떤 분야의 영상인가요?"
+      },
+      {
+        "id": "Q3",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2",
+      "Q3"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_020",
+    "query": "텍스트 분류에서 라벨 데이터 부족 문제를 다룬 논문 찾아줘.",
+    "ambiguity_type": "method",
+    "ground_truth_intent": {
+      "method": "active_learning",
+      "task": "text_classification",
+      "language": "korean"
+    },
+    "candidate_intents": [
+      {
+        "method": "data_augmentation",
+        "task": "text_classification",
+        "language": "english"
+      },
+      {
+        "method": "semi_supervised",
+        "task": "text_classification",
+        "language": "english"
+      },
+      {
+        "method": "few_shot_prompting",
+        "task": "text_classification",
+        "language": "english"
+      },
+      {
+        "method": "active_learning",
+        "task": "text_classification",
+        "language": "korean"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "language",
+        "text": "영어와 한국어 중 어떤 언어의 텍스트인가요?"
+      },
+      {
+        "id": "Q3",
+        "slot": "method",
+        "text": "어떤 접근 방식인가요? (데이터 증강, 준지도 학습, Few-shot 프롬프팅, 능동 학습 등)"
+      }
+    ],
+    "best_questions": [
+      "Q3"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_021",
+    "query": "오픈 도메인 질의응답 논문 찾아줘.",
+    "ambiguity_type": "method",
+    "ground_truth_intent": {
+      "method": "retrieve_then_read",
+      "task": "open_domain_qa"
+    },
+    "candidate_intents": [
+      {
+        "method": "retrieve_then_read",
+        "task": "open_domain_qa"
+      },
+      {
+        "method": "closed_book_llm",
+        "task": "open_domain_qa"
+      },
+      {
+        "method": "knowledge_graph",
+        "task": "open_domain_qa"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "method",
+        "text": "어떤 방식의 질의응답인가요? (검색 후 독해, 검색 없는 LLM, 지식 그래프 기반)"
+      },
+      {
+        "id": "Q2",
+        "slot": "task",
+        "text": "어떤 범위의 질의응답인가요? (오픈 도메인, 특정 도메인)"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_022",
+    "query": "이미지 생성 모델 논문 찾아줘.",
+    "ambiguity_type": "method",
+    "ground_truth_intent": {
+      "method": "diffusion",
+      "task": "image_generation"
+    },
+    "candidate_intents": [
+      {
+        "method": "gan",
+        "task": "image_generation"
+      },
+      {
+        "method": "diffusion",
+        "task": "image_generation"
+      },
+      {
+        "method": "autoregressive",
+        "task": "image_generation"
+      },
+      {
+        "method": "vae",
+        "task": "image_generation"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "method",
+        "text": "어떤 생성 모델 계열인가요? (GAN, Diffusion, Autoregressive, VAE)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_023",
+    "query": "LLM 환각을 줄이는 방법에 대한 논문 찾아줘.",
+    "ambiguity_type": "method",
+    "ground_truth_intent": {
+      "method": "self_verification",
+      "problem": "hallucination"
+    },
+    "candidate_intents": [
+      {
+        "method": "retrieval_augmentation",
+        "problem": "hallucination"
+      },
+      {
+        "method": "decoding_strategy",
+        "problem": "hallucination"
+      },
+      {
+        "method": "fine_tuning_rlhf",
+        "problem": "hallucination"
+      },
+      {
+        "method": "self_verification",
+        "problem": "hallucination"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "problem",
+        "text": "어떤 문제를 해결하려는 논문인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "method",
+        "text": "어떤 접근 방식인가요? (검색 증강, 디코딩 전략, 파인튜닝/RLHF, 자기 검증 등)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_024",
+    "query": "LLM 경량화 논문 찾아줘.",
+    "ambiguity_type": "method",
+    "ground_truth_intent": {
+      "method": "quantization",
+      "model_family": "qwen",
+      "model": "llm"
+    },
+    "candidate_intents": [
+      {
+        "method": "pruning",
+        "model_family": "llama",
+        "model": "llm"
+      },
+      {
+        "method": "pruning",
+        "model_family": "mistral",
+        "model": "llm"
+      },
+      {
+        "method": "quantization",
+        "model_family": "qwen",
+        "model": "llm"
+      },
+      {
+        "method": "quantization",
+        "model_family": "opt",
+        "model": "llm"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "model",
+        "text": "어떤 종류의 모델을 경량화하나요? (LLM, 비전 모델, 음성 모델 등)"
+      },
+      {
+        "id": "Q2",
+        "slot": "method",
+        "text": "어떤 경량화 기법인가요? (가지치기, 양자화)"
+      },
+      {
+        "id": "Q3",
+        "slot": "model_family",
+        "text": "어떤 모델 계열을 대상으로 하나요? (LLaMA, Mistral, Qwen, OPT)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_025",
+    "query": "RAG 관련 논문 찾아줘.",
+    "ambiguity_type": "constraint",
+    "ground_truth_intent": {
+      "paper_type": "survey",
+      "method": "rag"
+    },
+    "candidate_intents": [
+      {
+        "paper_type": "survey",
+        "method": "rag"
+      },
+      {
+        "paper_type": "new_method",
+        "method": "rag"
+      },
+      {
+        "paper_type": "benchmark",
+        "method": "rag"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "paper_type",
+        "text": "어떤 종류의 논문이 필요하신가요? (서베이, 새로운 방법 제안, 벤치마크)"
+      },
+      {
+        "id": "Q2",
+        "slot": "method",
+        "text": "어떤 기술에 관한 논문인가요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_026",
+    "query": "한국어 형태소 분석 논문 찾아줘.",
+    "ambiguity_type": "constraint",
+    "ground_truth_intent": {
+      "period": "after_2020",
+      "task": "morphological_analysis",
+      "language": "korean",
+      "method": "neural"
+    },
+    "candidate_intents": [
+      {
+        "period": "before_2015",
+        "task": "morphological_analysis",
+        "language": "korean",
+        "method": "rule_based"
+      },
+      {
+        "period": "2015_2019",
+        "task": "morphological_analysis",
+        "language": "korean",
+        "method": "neural"
+      },
+      {
+        "period": "after_2020",
+        "task": "morphological_analysis",
+        "language": "korean",
+        "method": "neural"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "period",
+        "text": "어느 시기의 논문을 찾으시나요? (2015년 이전, 2015~2019년, 2020년 이후)"
+      },
+      {
+        "id": "Q2",
+        "slot": "method",
+        "text": "규칙 기반과 신경망 기반 중 어떤 방법인가요?"
+      },
+      {
+        "id": "Q3",
+        "slot": "language",
+        "text": "어떤 언어를 대상으로 하나요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q3"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_027",
+    "query": "멀티모달 감정 인식 논문 찾아줘.",
+    "ambiguity_type": "constraint",
+    "ground_truth_intent": {
+      "language": "korean",
+      "task": "multimodal_emotion_recognition"
+    },
+    "candidate_intents": [
+      {
+        "language": "english",
+        "task": "multimodal_emotion_recognition"
+      },
+      {
+        "language": "korean",
+        "task": "multimodal_emotion_recognition"
+      },
+      {
+        "language": "multilingual",
+        "task": "multimodal_emotion_recognition"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "language",
+        "text": "어떤 언어의 데이터를 다룬 논문이 필요하신가요? (영어, 한국어, 다국어)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_028",
+    "query": "추천 시스템의 공정성을 다룬 논문 찾아줘.",
+    "ambiguity_type": "constraint",
+    "ground_truth_intent": {
+      "publication_type": "journal",
+      "topic": "recommender_fairness",
+      "stakeholder": "user_side"
+    },
+    "candidate_intents": [
+      {
+        "publication_type": "conference",
+        "topic": "recommender_fairness",
+        "stakeholder": "user_side"
+      },
+      {
+        "publication_type": "journal",
+        "topic": "recommender_fairness",
+        "stakeholder": "user_side"
+      },
+      {
+        "publication_type": "preprint",
+        "topic": "recommender_fairness",
+        "stakeholder": "provider_side"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "publication_type",
+        "text": "어떤 형태로 출판된 논문이 필요하신가요? (학회 논문, 저널 논문, 프리프린트)"
+      },
+      {
+        "id": "Q2",
+        "slot": "topic",
+        "text": "어떤 주제의 논문인가요?"
+      },
+      {
+        "id": "Q3",
+        "slot": "stakeholder",
+        "text": "사용자 측 공정성과 제공자 측 공정성 중 어떤 쪽인가요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_029",
+    "query": "가볍게 돌릴 수 있는 음성 합성 논문 찾아줘.",
+    "ambiguity_type": "constraint",
+    "ground_truth_intent": {
+      "compute": "mobile_device",
+      "task": "speech_synthesis"
+    },
+    "candidate_intents": [
+      {
+        "compute": "consumer_gpu",
+        "task": "speech_synthesis"
+      },
+      {
+        "compute": "mobile_device",
+        "task": "speech_synthesis"
+      },
+      {
+        "compute": "cpu_only",
+        "task": "speech_synthesis"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "compute",
+        "text": "어떤 환경에서 실행하려고 하시나요? (일반 GPU, 모바일 기기, CPU 전용)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_030",
+    "query": "대화 시스템 평가 방법 논문 찾아줘.",
+    "ambiguity_type": "constraint",
+    "ground_truth_intent": {
+      "period": "after_2023",
+      "topic": "dialogue_evaluation"
+    },
+    "candidate_intents": [
+      {
+        "period": "before_2020",
+        "topic": "dialogue_evaluation"
+      },
+      {
+        "period": "2020_2022",
+        "topic": "dialogue_evaluation"
+      },
+      {
+        "period": "after_2023",
+        "topic": "dialogue_evaluation"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "period",
+        "text": "어느 시기의 논문을 찾으시나요? (2020년 이전, 2020~2022년, 2023년 이후)"
+      },
+      {
+        "id": "Q2",
+        "slot": "topic",
+        "text": "어떤 주제의 논문인가요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_031",
+    "query": "공개 데이터셋을 쓴 임상 텍스트 NLP 논문 찾아줘.",
+    "ambiguity_type": "constraint",
+    "ground_truth_intent": {
+      "language": "korean",
+      "period": "after_2023",
+      "dataset_access": "public",
+      "domain": "clinical_text"
+    },
+    "candidate_intents": [
+      {
+        "language": "english",
+        "period": "before_2015",
+        "dataset_access": "public",
+        "domain": "clinical_text"
+      },
+      {
+        "language": "english",
+        "period": "2020_2022",
+        "dataset_access": "public",
+        "domain": "clinical_text"
+      },
+      {
+        "language": "korean",
+        "period": "2015_2019",
+        "dataset_access": "public",
+        "domain": "clinical_text"
+      },
+      {
+        "language": "korean",
+        "period": "after_2023",
+        "dataset_access": "public",
+        "domain": "clinical_text"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "dataset_access",
+        "text": "데이터셋 공개 여부에 조건이 있나요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "period",
+        "text": "어느 시기의 논문을 찾으시나요? (2015년 이전, 2015~2019년, 2020~2022년, 2023년 이후)"
+      },
+      {
+        "id": "Q3",
+        "slot": "language",
+        "text": "어떤 언어의 임상 텍스트를 다룬 논문이 필요하신가요? (영어, 한국어)"
+      }
+    ],
+    "best_questions": [
+      "Q3"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_032",
+    "query": "자율주행 3D 객체 탐지 논문 찾아줘.",
+    "ambiguity_type": "constraint",
+    "ground_truth_intent": {
+      "benchmark": "nuscenes",
+      "task": "3d_object_detection"
+    },
+    "candidate_intents": [
+      {
+        "benchmark": "kitti",
+        "task": "3d_object_detection"
+      },
+      {
+        "benchmark": "nuscenes",
+        "task": "3d_object_detection"
+      },
+      {
+        "benchmark": "waymo_open",
+        "task": "3d_object_detection"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "benchmark",
+        "text": "어떤 벤치마크에서 평가한 논문이 필요하신가요? (KITTI, nuScenes, Waymo Open)"
+      },
+      {
+        "id": "Q2",
+        "slot": "task",
+        "text": "어떤 과제의 논문을 찾으시나요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_033",
+    "query": "추천 시스템에 LLM을 활용한 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "llm_role": "ranker",
+      "domain": "news"
+    },
+    "candidate_intents": [
+      {
+        "llm_role": "ranker",
+        "domain": "ecommerce"
+      },
+      {
+        "llm_role": "ranker",
+        "domain": "news"
+      },
+      {
+        "llm_role": "generator",
+        "domain": "ecommerce"
+      },
+      {
+        "llm_role": "feature_encoder",
+        "domain": "movie"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "domain",
+        "text": "어떤 분야의 추천인가요? (이커머스, 뉴스, 영화)"
+      },
+      {
+        "id": "Q2",
+        "slot": "llm_role",
+        "text": "LLM이 어떤 역할을 하나요? (순위 결정, 추천 생성, 특징 인코더)"
+      }
+    ],
+    "best_questions": [
+      "Q1",
+      "Q2"
+    ],
+    "unnecessary_questions": [],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_034",
+    "query": "의료 영상 분석 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "modality": "mri",
+      "task": "segmentation",
+      "domain": "medical"
+    },
+    "candidate_intents": [
+      {
+        "modality": "ct",
+        "task": "segmentation",
+        "domain": "medical"
+      },
+      {
+        "modality": "mri",
+        "task": "segmentation",
+        "domain": "medical"
+      },
+      {
+        "modality": "xray",
+        "task": "classification",
+        "domain": "medical"
+      },
+      {
+        "modality": "pathology",
+        "task": "classification",
+        "domain": "medical"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "분할과 분류 중 어떤 과제인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "modality",
+        "text": "어떤 영상 종류인가요? (CT, MRI, X-ray, 병리)"
+      },
+      {
+        "id": "Q3",
+        "slot": "domain",
+        "text": "어떤 분야의 영상인가요?"
+      }
+    ],
+    "best_questions": [
+      "Q1",
+      "Q2"
+    ],
+    "unnecessary_questions": [
+      "Q3"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_035",
+    "query": "챗봇 안전성 관련 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "risk": "jailbreak",
+      "focus": "defense"
+    },
+    "candidate_intents": [
+      {
+        "risk": "jailbreak",
+        "focus": "defense"
+      },
+      {
+        "risk": "jailbreak",
+        "focus": "evaluation"
+      },
+      {
+        "risk": "toxicity",
+        "focus": "defense"
+      },
+      {
+        "risk": "privacy_leakage",
+        "focus": "evaluation"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "focus",
+        "text": "방어 기법과 평가 중 어떤 쪽인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "risk",
+        "text": "어떤 위험을 다루나요? (탈옥 공격, 유해 발화, 개인정보 유출)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_036",
+    "query": "논문 요약을 자동화한 연구 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "input": "full_text",
+      "output": "lay_summary"
+    },
+    "candidate_intents": [
+      {
+        "input": "full_text",
+        "output": "tldr"
+      },
+      {
+        "input": "full_text",
+        "output": "structured_summary"
+      },
+      {
+        "input": "abstract",
+        "output": "lay_summary"
+      },
+      {
+        "input": "full_text",
+        "output": "lay_summary"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "output",
+        "text": "어떤 형태의 요약인가요? (한 줄 요약, 구조화 요약, 일반인용 쉬운 요약)"
+      },
+      {
+        "id": "Q2",
+        "slot": "input",
+        "text": "초록과 본문 전체 중 무엇을 입력으로 쓰나요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_037",
+    "query": "멀티모달 LLM 벤치마크 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "modality": "video",
+      "capability": "reasoning"
+    },
+    "candidate_intents": [
+      {
+        "modality": "image",
+        "capability": "reasoning"
+      },
+      {
+        "modality": "image",
+        "capability": "hallucination"
+      },
+      {
+        "modality": "video",
+        "capability": "reasoning"
+      },
+      {
+        "modality": "audio",
+        "capability": "reasoning"
+      },
+      {
+        "modality": "image",
+        "capability": "ocr"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "modality",
+        "text": "어떤 모달리티를 평가하나요? (이미지, 비디오, 오디오)"
+      },
+      {
+        "id": "Q2",
+        "slot": "capability",
+        "text": "어떤 능력을 평가하나요? (추론, 환각, 문자 인식)"
+      }
+    ],
+    "best_questions": [
+      "Q1",
+      "Q2"
+    ],
+    "unnecessary_questions": [],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_038",
+    "query": "한국어 LLM 연구 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "focus": "instruction_tuning",
+      "model_size": "small",
+      "language": "korean"
+    },
+    "candidate_intents": [
+      {
+        "focus": "pretraining",
+        "model_size": "large",
+        "language": "korean"
+      },
+      {
+        "focus": "instruction_tuning",
+        "model_size": "small",
+        "language": "korean"
+      },
+      {
+        "focus": "instruction_tuning",
+        "model_size": "large",
+        "language": "korean"
+      },
+      {
+        "focus": "evaluation",
+        "model_size": "large",
+        "language": "korean"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "model_size",
+        "text": "소형 모델과 대형 모델 중 어떤 쪽인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "language",
+        "text": "어떤 언어를 대상으로 하나요?"
+      },
+      {
+        "id": "Q3",
+        "slot": "focus",
+        "text": "어떤 연구 단계인가요? (사전학습, 지시 튜닝, 평가)"
+      }
+    ],
+    "best_questions": [
+      "Q3"
+    ],
+    "unnecessary_questions": [
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_039",
+    "query": "지식 그래프 관련 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "task": "kg_qa",
+      "method": "llm"
+    },
+    "candidate_intents": [
+      {
+        "task": "kg_completion",
+        "method": "embedding"
+      },
+      {
+        "task": "kg_completion",
+        "method": "gnn"
+      },
+      {
+        "task": "kg_qa",
+        "method": "llm"
+      },
+      {
+        "task": "kg_construction",
+        "method": "llm"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "method",
+        "text": "어떤 방법을 쓰나요? (임베딩, GNN, LLM)"
+      },
+      {
+        "id": "Q2",
+        "slot": "task",
+        "text": "어떤 과제인가요? (그래프 완성, 그래프 기반 질의응답, 그래프 구축)"
+      }
+    ],
+    "best_questions": [
+      "Q2"
+    ],
+    "unnecessary_questions": [],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_040",
+    "query": "음성 감정 인식 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "language": "korean",
+      "speech_type": "natural"
+    },
+    "candidate_intents": [
+      {
+        "language": "english",
+        "speech_type": "acted"
+      },
+      {
+        "language": "english",
+        "speech_type": "natural"
+      },
+      {
+        "language": "korean",
+        "speech_type": "natural"
+      },
+      {
+        "language": "multilingual",
+        "speech_type": "natural"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "language",
+        "text": "어떤 언어의 음성인가요? (영어, 한국어, 다국어)"
+      },
+      {
+        "id": "Q2",
+        "slot": "speech_type",
+        "text": "연기된 음성과 자연스러운 대화 음성 중 어떤 쪽인가요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_041",
+    "query": "주가 예측에 딥러닝을 쓴 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "data": "news_text",
+      "horizon": "daily"
+    },
+    "candidate_intents": [
+      {
+        "data": "price_series",
+        "horizon": "intraday"
+      },
+      {
+        "data": "price_series",
+        "horizon": "daily"
+      },
+      {
+        "data": "news_text",
+        "horizon": "daily"
+      },
+      {
+        "data": "social_media",
+        "horizon": "daily"
+      },
+      {
+        "data": "news_text",
+        "horizon": "intraday"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "data",
+        "text": "어떤 데이터를 입력으로 쓰나요? (가격 시계열, 뉴스 텍스트, 소셜 미디어)"
+      },
+      {
+        "id": "Q2",
+        "slot": "horizon",
+        "text": "장중 단위와 일 단위 중 어떤 예측인가요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_042",
+    "query": "로봇 조작 학습 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "learning": "vla_model",
+      "environment": "real_world"
+    },
+    "candidate_intents": [
+      {
+        "learning": "imitation_learning",
+        "environment": "real_world"
+      },
+      {
+        "learning": "reinforcement_learning",
+        "environment": "simulation"
+      },
+      {
+        "learning": "vla_model",
+        "environment": "real_world"
+      },
+      {
+        "learning": "imitation_learning",
+        "environment": "simulation"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "learning",
+        "text": "어떤 접근 방식인가요? (모방 학습, 강화학습, Vision-Language-Action 모델)"
+      },
+      {
+        "id": "Q2",
+        "slot": "environment",
+        "text": "시뮬레이션과 실제 로봇 중 어떤 환경인가요?"
+      }
+    ],
+    "best_questions": [
+      "Q1"
+    ],
+    "unnecessary_questions": [],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_043",
+    "query": "LLM 에이전트 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "application": "software_engineering",
+      "component": "tool_use"
+    },
+    "candidate_intents": [
+      {
+        "application": "web_navigation",
+        "component": "planning"
+      },
+      {
+        "application": "web_navigation",
+        "component": "tool_use"
+      },
+      {
+        "application": "software_engineering",
+        "component": "tool_use"
+      },
+      {
+        "application": "scientific_discovery",
+        "component": "planning"
+      },
+      {
+        "application": "software_engineering",
+        "component": "memory"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "application",
+        "text": "어떤 응용 분야의 에이전트인가요? (웹 탐색, 소프트웨어 개발, 과학 연구)"
+      },
+      {
+        "id": "Q2",
+        "slot": "component",
+        "text": "에이전트의 어떤 구성 요소를 다루나요? (계획, 도구 사용, 메모리)"
+      }
+    ],
+    "best_questions": [
+      "Q1",
+      "Q2"
+    ],
+    "unnecessary_questions": [],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_044",
+    "query": "문서 이해 모델 논문 찾아줘.",
+    "ambiguity_type": "multiple",
+    "ground_truth_intent": {
+      "document": "scientific",
+      "task": "document_vqa"
+    },
+    "candidate_intents": [
+      {
+        "document": "invoice_receipt",
+        "task": "information_extraction"
+      },
+      {
+        "document": "scientific",
+        "task": "document_vqa"
+      },
+      {
+        "document": "scientific",
+        "task": "layout_analysis"
+      },
+      {
+        "document": "form",
+        "task": "information_extraction"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "task",
+        "text": "어떤 과제인가요? (정보 추출, 문서 질의응답, 레이아웃 분석)"
+      },
+      {
+        "id": "Q2",
+        "slot": "document",
+        "text": "어떤 문서를 다루나요? (영수증·청구서, 학술 문서, 양식)"
+      }
+    ],
+    "best_questions": [
+      "Q1",
+      "Q2"
+    ],
+    "unnecessary_questions": [],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_045",
+    "query": "2023년 이후 발표된 한국어 오픈 도메인 질의응답 데이터셋 논문 찾아줘.",
+    "ambiguity_type": "unambiguous",
+    "ground_truth_intent": {
+      "task": "open_domain_qa",
+      "language": "korean",
+      "paper_type": "dataset",
+      "period": "after_2023"
+    },
+    "candidate_intents": [
+      {
+        "task": "open_domain_qa",
+        "language": "korean",
+        "paper_type": "dataset",
+        "period": "after_2023"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "language",
+        "text": "어떤 언어의 데이터셋인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "period",
+        "text": "어느 시기의 논문을 찾으시나요?"
+      }
+    ],
+    "best_questions": [
+      "STOP"
+    ],
+    "unnecessary_questions": [
+      "Q1",
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_046",
+    "query": "CT 영상에서 폐결절을 분할하는 U-Net 기반 논문 찾아줘.",
+    "ambiguity_type": "unambiguous",
+    "ground_truth_intent": {
+      "modality": "ct",
+      "task": "segmentation",
+      "target": "lung_nodule",
+      "method": "unet"
+    },
+    "candidate_intents": [
+      {
+        "modality": "ct",
+        "task": "segmentation",
+        "target": "lung_nodule",
+        "method": "unet"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "modality",
+        "text": "어떤 영상 종류인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "method",
+        "text": "어떤 모델 구조를 쓰나요?"
+      }
+    ],
+    "best_questions": [
+      "STOP"
+    ],
+    "unnecessary_questions": [
+      "Q1",
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_047",
+    "query": "LoRA로 LLM을 파인튜닝하는 새로운 방법을 제안한 논문 찾아줘.",
+    "ambiguity_type": "unambiguous",
+    "ground_truth_intent": {
+      "method": "lora",
+      "model": "llm",
+      "paper_type": "new_method"
+    },
+    "candidate_intents": [
+      {
+        "method": "lora",
+        "model": "llm",
+        "paper_type": "new_method"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "method",
+        "text": "어떤 파인튜닝 기법인가요?"
+      }
+    ],
+    "best_questions": [
+      "STOP"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_048",
+    "query": "BERT로 영어 뉴스 기사 감성 분석을 한 논문 찾아줘.",
+    "ambiguity_type": "unambiguous",
+    "ground_truth_intent": {
+      "model": "bert",
+      "language": "english",
+      "domain": "news",
+      "task": "sentiment_analysis"
+    },
+    "candidate_intents": [
+      {
+        "model": "bert",
+        "language": "english",
+        "domain": "news",
+        "task": "sentiment_analysis"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "domain",
+        "text": "어떤 분야의 텍스트인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "language",
+        "text": "어떤 언어의 데이터인가요?"
+      }
+    ],
+    "best_questions": [
+      "STOP"
+    ],
+    "unnecessary_questions": [
+      "Q1",
+      "Q2"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_049",
+    "query": "Diffusion 모델 기반 텍스트-이미지 생성 서베이 논문 찾아줘.",
+    "ambiguity_type": "unambiguous",
+    "ground_truth_intent": {
+      "method": "diffusion",
+      "task": "text_to_image",
+      "paper_type": "survey"
+    },
+    "candidate_intents": [
+      {
+        "method": "diffusion",
+        "task": "text_to_image",
+        "paper_type": "survey"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "paper_type",
+        "text": "어떤 종류의 논문이 필요하신가요?"
+      }
+    ],
+    "best_questions": [
+      "STOP"
+    ],
+    "unnecessary_questions": [
+      "Q1"
+    ],
+    "split": "unassigned"
+  },
+  {
+    "id": "EVAL_050",
+    "query": "강화학습 기반 4족 보행 로봇의 sim-to-real 전이 논문 찾아줘.",
+    "ambiguity_type": "unambiguous",
+    "ground_truth_intent": {
+      "method": "reinforcement_learning",
+      "robot": "quadruped",
+      "setting": "sim_to_real"
+    },
+    "candidate_intents": [
+      {
+        "method": "reinforcement_learning",
+        "robot": "quadruped",
+        "setting": "sim_to_real"
+      }
+    ],
+    "candidate_questions": [
+      {
+        "id": "Q1",
+        "slot": "robot",
+        "text": "어떤 종류의 로봇인가요?"
+      },
+      {
+        "id": "Q2",
+        "slot": "setting",
+        "text": "시뮬레이션과 실제 환경 중 어떤 설정인가요?"
+      }
+    ],
+    "best_questions": [
+      "STOP"
+    ],
+    "unnecessary_questions": [
+      "Q1",
+      "Q2"
+    ],
+    "split": "unassigned"
+  }
+]
