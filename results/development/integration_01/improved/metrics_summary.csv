@@ -1,0 +1,2 @@
+n_cases,n_valid,n_failure,n_api_error,n_invalid_response,n_malformed,n_missing,n_correct,accuracy,n_unnecessary,uqr,avg_ig,ig_denominator,ig_available
+20,20,0,0,0,0,0,19,0.95,0,0.0,1.4766,20,True

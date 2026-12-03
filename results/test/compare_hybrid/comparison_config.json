@@ -1,0 +1,37 @@
+{
+  "runs": [
+    {
+      "name": "Baseline",
+      "dir": "results/test/baseline",
+      "agent": "baseline",
+      "model": "gpt-6-luna",
+      "served_models": [
+        "gpt-6-luna"
+      ],
+      "run_started_at": "2026-12-02T15:53:40+09:00"
+    },
+    {
+      "name": "Improved_hybrid",
+      "dir": "results/test/improved_hybrid",
+      "agent": "improved_hybrid",
+      "model": null,
+      "served_models": [
+        "gpt-6-luna"
+      ],
+      "run_started_at": "2026-12-02T15:56:05+09:00"
+    }
+  ],
+  "data": {
+    "path": "data/test_30.json",
+    "sha256": "f1ac9ed36562d896be4b91a9f80fe5aff73f4bc2a1790749d6728a31d22e0239",
+    "n_cases": 30
+  },
+  "categories": [
+    "Both Correct",
+    "Improved_hybrid Only Correct",
+    "Baseline Only Correct",
+    "Both Incorrect"
+  ],
+  "script_sha256": "a06d16cb5b982a5e027085ef5ac7a7e802b0ed3b3e093bb27eb1a6edb8cb0bd8",
+  "created_at": "2026-12-02T16:03:31+09:00"
+}

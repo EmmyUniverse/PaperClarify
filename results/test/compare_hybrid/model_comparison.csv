@@ -1,0 +1,13 @@
+metric,Baseline,Improved_hybrid,diff(Improved_hybrid-Baseline)
+accuracy,0.9,0.9333,0.0333
+uqr,0.0,0.0,0.0
+avg_ig,1.4497,1.4664,0.0167
+ig_denominator,30,30,0.0
+n_cases,30,30,0.0
+n_correct,27,28,1.0
+n_unnecessary,0,0,0.0
+n_failure,0,0,0.0
+both_correct,,,27
+improved_hybrid_only_correct,,,1
+baseline_only_correct,,,0
+both_incorrect,,,2

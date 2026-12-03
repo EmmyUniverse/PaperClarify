@@ -1,0 +1,13 @@
+metric,Baseline,Improved,diff(Improved-Baseline)
+accuracy,1.0,0.95,-0.05
+uqr,0.0,0.0,0.0
+avg_ig,1.4266,1.4766,0.05
+ig_denominator,20,20,0.0
+n_cases,20,20,0.0
+n_correct,20,19,-1.0
+n_unnecessary,0,0,0.0
+n_failure,0,0,0.0
+both_correct,,,19
+improved_only_correct,,,0
+baseline_only_correct,,,1
+both_incorrect,,,0

@@ -1,0 +1,55 @@
+{
+  "agent": "baseline",
+  "agent_config": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "temperature": "not set (gpt-6-luna supports only the default value 1)",
+    "llm_seed": null,
+    "prompt_version": "baseline_v1",
+    "prompt_file": "prompts/baseline_prompt.txt",
+    "prompt_sha256": "5e5a6e1c9f42452a7db5611c4d4093a164706eba989c3871ade36472fc3b9d14",
+    "response_rule": "strip whitespace/quotes/backticks and one trailing period; must equal a candidate id or STOP",
+    "invalid_response_retries": 0
+  },
+  "served_models": [
+    "gpt-6-luna"
+  ],
+  "warmup": null,
+  "data": {
+    "path": "data/test_30.json",
+    "sha256": "f1ac9ed36562d896be4b91a9f80fe5aff73f4bc2a1790749d6728a31d22e0239",
+    "n_cases": 30
+  },
+  "dataset_split_seed": 42,
+  "run_started_at": "2026-12-02T15:53:40+09:00",
+  "run_finished_at": "2026-12-02T15:54:38+09:00",
+  "status_counts": {
+    "ok": 30,
+    "error": 0
+  },
+  "token_usage": {
+    "prompt_tokens": 9993,
+    "completion_tokens": 1701,
+    "reasoning_tokens": 1374
+  },
+  "git_commit": null,
+  "code_sha256": {
+    "run_experiment.py": "3da2cc280ee42dd1d781ab445b14e1fc1e9de14663b5373fed7ea535db2fb2b3",
+    "llm_client.py": "7c0666b67ba60bdacaf2bb636ac8cad37c6757b56ab523676702636908827642",
+    "baseline.py": "4614b55eaa0ef45ab06e417616dfd5051d6b0c7708bd39ba3088b30c32aa0a2f",
+    "prompts/baseline_prompt.txt": "5e5a6e1c9f42452a7db5611c4d4093a164706eba989c3871ade36472fc3b9d14",
+    "improved_agent.py": "710a0a66207543a473c6863376e585fb4b6da398727dc6c081d21aa5261a4ad8",
+    "baseline_local.py": "a094c0cdd4c3c1edc190b284777ed03041fec534df8539cfbd50bc3f1883c413",
+    "improved_hybrid.py": "332a9ace15e968384160dde0869e914eeb1e0c212fb72ff9d4fb843705ab2aa4"
+  },
+  "python": "3.11.9",
+  "llm_retry_policy": {
+    "max_retries": 2,
+    "backoff_seconds": [
+      2,
+      4
+    ],
+    "retry_on": "HTTP 429 (rate limit), 5xx, timeout, connection error",
+    "timeout_seconds": 60
+  }
+}

@@ -1,0 +1,21 @@
+id,ambiguity_type,best_questions,unnecessary_questions,Baseline_selected,Baseline_outcome,Baseline_correct,Baseline_ig,Improved_selected,Improved_outcome,Improved_correct,Improved_ig,category
+EVAL_004,domain,Q3,Q1,Q3,correct,True,2.0,Q3,correct,True,2.0,Both Correct
+EVAL_005,domain,Q2,Q1,Q2,correct,True,1.584962500721156,Q2,correct,True,1.584962500721156,Both Correct
+EVAL_007,domain,Q2,Q1,Q2,correct,True,1.584962500721156,Q2,correct,True,1.584962500721156,Both Correct
+EVAL_011,task,Q2,Q1,Q2,correct,True,2.0,Q2,correct,True,2.0,Both Correct
+EVAL_012,task,Q3,Q2,Q3,correct,True,1.0,Q1,incorrect,False,2.0,Baseline Only Correct
+EVAL_016,task,Q1,Q2,Q1,correct,True,1.584962500721156,Q1,correct,True,1.584962500721156,Both Correct
+EVAL_019,method,Q1,Q2|Q3,Q1,correct,True,2.0,Q1,correct,True,2.0,Both Correct
+EVAL_020,method,Q3,Q1,Q3,correct,True,2.0,Q3,correct,True,2.0,Both Correct
+EVAL_022,method,Q2,Q1,Q2,correct,True,2.0,Q2,correct,True,2.0,Both Correct
+EVAL_025,constraint,Q1,Q2,Q1,correct,True,1.584962500721156,Q1,correct,True,1.584962500721156,Both Correct
+EVAL_026,constraint,Q1,Q3,Q1,correct,True,1.584962500721156,Q1,correct,True,1.584962500721156,Both Correct
+EVAL_027,constraint,Q2,Q1,Q2,correct,True,1.584962500721156,Q2,correct,True,1.584962500721156,Both Correct
+EVAL_034,multiple,Q1|Q2,Q3,Q2,correct,True,2.0,Q2,correct,True,2.0,Both Correct
+EVAL_036,multiple,Q1,,Q1,correct,True,1.5,Q1,correct,True,1.5,Both Correct
+EVAL_038,multiple,Q3,Q2,Q3,correct,True,1.5,Q3,correct,True,1.5,Both Correct
+EVAL_043,multiple,Q1|Q2,,Q1,correct,True,1.5219280948873621,Q1,correct,True,1.5219280948873621,Both Correct
+EVAL_044,multiple,Q1|Q2,,Q1,correct,True,1.5,Q1,correct,True,1.5,Both Correct
+EVAL_046,unambiguous,STOP,Q1|Q2,STOP,correct,True,0.0,STOP,correct,True,0.0,Both Correct
+EVAL_047,unambiguous,STOP,Q1,STOP,correct,True,0.0,STOP,correct,True,0.0,Both Correct
+EVAL_049,unambiguous,STOP,Q1,STOP,correct,True,0.0,STOP,correct,True,0.0,Both Correct

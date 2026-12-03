@@ -1,0 +1,13 @@
+metric,Baseline,Baseline_local,diff(Baseline_local-Baseline)
+accuracy,0.9,0.7667,-0.1333
+uqr,0.0,0.0667,0.0667
+avg_ig,1.4497,1.3461,-0.1036
+ig_denominator,30,30,0.0
+n_cases,30,30,0.0
+n_correct,27,23,-4.0
+n_unnecessary,0,2,2.0
+n_failure,0,0,0.0
+both_correct,,,22
+baseline_local_only_correct,,,1
+baseline_only_correct,,,5
+both_incorrect,,,2

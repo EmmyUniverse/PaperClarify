@@ -1,0 +1,31 @@
+id,ambiguity_type,best_questions,unnecessary_questions,Baseline_selected,Baseline_outcome,Baseline_correct,Baseline_ig,Baseline_local_selected,Baseline_local_outcome,Baseline_local_correct,Baseline_local_ig,category
+EVAL_001,domain,Q2,Q1,Q2,correct,True,2.0,Q2,correct,True,2.0,Both Correct
+EVAL_002,domain,Q2,Q1,Q2,correct,True,1.584962500721156,Q1,incorrect,False,0.0,Baseline Only Correct
+EVAL_003,domain,Q1,Q2,Q1,correct,True,2.0,Q1,correct,True,2.0,Both Correct
+EVAL_006,domain,Q2,Q3,Q2,correct,True,1.0,Q1,incorrect,False,2.0,Baseline Only Correct
+EVAL_008,domain,Q1,Q2,Q1,correct,True,2.0,Q1,correct,True,2.0,Both Correct
+EVAL_009,task,Q3,Q1,Q3,correct,True,2.0,Q3,correct,True,2.0,Both Correct
+EVAL_010,task,Q2,Q1,Q2,correct,True,1.584962500721156,Q2,correct,True,1.584962500721156,Both Correct
+EVAL_013,task,Q2,Q1,Q2,correct,True,1.584962500721156,Q2,correct,True,1.584962500721156,Both Correct
+EVAL_014,task,Q1,Q2,Q1,correct,True,1.584962500721156,Q1,correct,True,1.584962500721156,Both Correct
+EVAL_015,task,Q3,Q2,Q3,correct,True,2.0,Q1,incorrect,False,0.8112781244591329,Baseline Only Correct
+EVAL_017,method,Q3,Q1|Q2,Q3,correct,True,2.0,Q3,correct,True,2.0,Both Correct
+EVAL_018,method,Q1,Q2,Q1,correct,True,2.0,Q1,correct,True,2.0,Both Correct
+EVAL_021,method,Q1,Q2,Q1,correct,True,1.584962500721156,Q1,correct,True,1.584962500721156,Both Correct
+EVAL_023,method,Q2,Q1,Q2,correct,True,2.0,Q1,incorrect,False,0.0,Baseline Only Correct
+EVAL_024,method,Q2,Q1,Q2,correct,True,1.0,Q2,correct,True,1.0,Both Correct
+EVAL_028,constraint,Q1,Q2,Q3,incorrect,False,0.9182958340544894,Q1,correct,True,1.584962500721156,Baseline_local Only Correct
+EVAL_029,constraint,Q2,Q1,Q2,correct,True,1.584962500721156,Q2,correct,True,1.584962500721156,Both Correct
+EVAL_030,constraint,Q1,Q2,Q1,correct,True,1.584962500721156,Q1,correct,True,1.584962500721156,Both Correct
+EVAL_031,constraint,Q3,Q1,Q2,incorrect,False,2.0,Q2,incorrect,False,2.0,Both Incorrect
+EVAL_032,constraint,Q1,Q2,Q1,correct,True,1.584962500721156,Q1,correct,True,1.584962500721156,Both Correct
+EVAL_033,multiple,Q1|Q2,,Q1,correct,True,1.5,Q1,correct,True,1.5,Both Correct
+EVAL_035,multiple,Q2,,Q1,incorrect,False,1.0,Q1,incorrect,False,1.0,Both Incorrect
+EVAL_037,multiple,Q1|Q2,,Q1,correct,True,1.3709505944546687,Q1,correct,True,1.3709505944546687,Both Correct
+EVAL_039,multiple,Q2,,Q2,correct,True,1.5,Q1,incorrect,False,1.5,Baseline Only Correct
+EVAL_040,multiple,Q1,,Q1,correct,True,1.5,Q1,correct,True,1.5,Both Correct
+EVAL_041,multiple,Q1,,Q1,correct,True,1.5219280948873621,Q1,correct,True,1.5219280948873621,Both Correct
+EVAL_042,multiple,Q1,,Q1,correct,True,1.5,Q1,correct,True,1.5,Both Correct
+EVAL_045,unambiguous,STOP,Q1|Q2,STOP,correct,True,0.0,STOP,correct,True,0.0,Both Correct
+EVAL_048,unambiguous,STOP,Q1|Q2,STOP,correct,True,0.0,STOP,correct,True,0.0,Both Correct
+EVAL_050,unambiguous,STOP,Q1|Q2,STOP,correct,True,0.0,STOP,correct,True,0.0,Both Correct

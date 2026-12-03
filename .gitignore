@@ -1,0 +1,31 @@
+# 팀 내부 문서 (공개 대상 아님)
+PaperClarify_역할분담.docx
+CLAUDE.md
+B_TODO.md
+README_B_draft.md
+
+# Office 임시 잠금 파일
+~$*
+
+# 비밀정보 및 캐시
+.env
+__pycache__/
+
+# 동작 확인용 결과 (공개 대상 아님)
+results/sample/
+
+# 공개 범위 확정 (12/02 팀 결정). ACTION_ITEMS.md, TASK_*.md는 공개, Report_*.md는 비공개
+data/evaluation_50_draft.json
+data/evaluation_50_draft_v2.json
+Report_*.md
+README_C_draft.md
+results/development/a4_check/
+results/development/improved_hybrid_run01_quota_error/
+
+# Dev 중간 확인 실행 (최종 근거는 baseline/, baseline_local/, integration_01/)
+results/development/comparison_check_01/
+results/development/improved_base/
+results/development/improved_hybrid/
+
+# 발표 자료: 명세 §6 공개 대상(데이터·코드·README·실제 결과)이 아니고 내부 문서를 참조함
+presentation/

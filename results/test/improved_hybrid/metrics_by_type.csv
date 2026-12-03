@@ -1,0 +1,7 @@
+ambiguity_type,n_cases,n_valid,n_failure,n_api_error,n_invalid_response,n_malformed,n_missing,n_correct,accuracy,n_unnecessary,uqr,avg_ig,ig_denominator,ig_available
+domain,5,5,0,0,0,0,0,5,1.0,0,0.0,1.717,5,True
+task,5,5,0,0,0,0,0,5,1.0,0,0.0,1.751,5,True
+method,5,5,0,0,0,0,0,5,1.0,0,0.0,1.717,5,True
+constraint,5,5,0,0,0,0,0,3,0.6,0,0.0,1.5346,5,True
+multiple,7,7,0,0,0,0,0,7,1.0,0,0.0,1.4847,7,True
+unambiguous,3,3,0,0,0,0,0,3,1.0,0,0.0,0.0,3,True

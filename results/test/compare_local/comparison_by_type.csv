@@ -1,0 +1,8 @@
+ambiguity_type,n_cases,Baseline_accuracy,Baseline_local_accuracy,diff_accuracy,Baseline_uqr,Baseline_local_uqr,Baseline_avg_ig,Baseline_local_avg_ig,Baseline_n_failure,Baseline_local_n_failure,both_correct,baseline_local_only_correct,baseline_only_correct,both_incorrect
+domain,5,1.0,0.6,-0.4,0.0,0.2,1.717,1.6,0,0,3,0,2,0
+task,5,1.0,0.8,-0.2,0.0,0.0,1.751,1.5132,0,0,4,0,1,0
+method,5,1.0,0.8,-0.2,0.0,0.2,1.717,1.317,0,0,4,0,1,0
+constraint,5,0.6,0.8,0.2,0.0,0.0,1.5346,1.668,0,0,3,1,0,1
+multiple,7,0.8571,0.7143,-0.1428,0.0,0.0,1.4133,1.4133,0,0,5,0,1,1
+unambiguous,3,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0,0,3,0,0,0
+all,30,0.9,0.7667,-0.1333,0.0,0.0667,1.4497,1.3461,0,0,22,1,5,2

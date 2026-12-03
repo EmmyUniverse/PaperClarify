@@ -1,0 +1,51 @@
+{
+  "agent": "improved",
+  "agent_config": {
+    "policy_version": "ig_base_v1",
+    "llm": null,
+    "ig": "uniform prior over candidate intents, deterministic slot answers, log2 (bits)",
+    "tie_policy": "question ID order (numeric: Q1 < Q2 < ... < Q10)",
+    "stop_policy": "single candidate intent, no question, or all IG == 0",
+    "eps": 1e-09,
+    "action_items": "none (base policy)"
+  },
+  "served_models": [],
+  "warmup": null,
+  "data": {
+    "path": "data/development_20.json",
+    "sha256": "aef6b20daa9a2bf8d953c9aa8a810fa7ae21eabf3b3fcc5b22183f7fc76ec6a3",
+    "n_cases": 20
+  },
+  "dataset_split_seed": 42,
+  "run_started_at": "2026-12-02T15:39:10+09:00",
+  "run_finished_at": "2026-12-02T15:39:10+09:00",
+  "status_counts": {
+    "ok": 20,
+    "error": 0
+  },
+  "token_usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "git_commit": null,
+  "code_sha256": {
+    "run_experiment.py": "3da2cc280ee42dd1d781ab445b14e1fc1e9de14663b5373fed7ea535db2fb2b3",
+    "llm_client.py": "7c0666b67ba60bdacaf2bb636ac8cad37c6757b56ab523676702636908827642",
+    "baseline.py": "4614b55eaa0ef45ab06e417616dfd5051d6b0c7708bd39ba3088b30c32aa0a2f",
+    "prompts/baseline_prompt.txt": "5e5a6e1c9f42452a7db5611c4d4093a164706eba989c3871ade36472fc3b9d14",
+    "improved_agent.py": "710a0a66207543a473c6863376e585fb4b6da398727dc6c081d21aa5261a4ad8",
+    "baseline_local.py": "a094c0cdd4c3c1edc190b284777ed03041fec534df8539cfbd50bc3f1883c413",
+    "improved_hybrid.py": "332a9ace15e968384160dde0869e914eeb1e0c212fb72ff9d4fb843705ab2aa4"
+  },
+  "python": "3.11.9",
+  "llm_retry_policy": {
+    "max_retries": 2,
+    "backoff_seconds": [
+      2,
+      4
+    ],
+    "retry_on": "HTTP 429 (rate limit), 5xx, timeout, connection error",
+    "timeout_seconds": 60
+  }
+}
