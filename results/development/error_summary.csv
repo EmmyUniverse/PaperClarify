@@ -1,0 +1,4 @@
+condition,n_cases,n_failure,1_invalid_response,2_unnecessary,3_duplicate,4_low_info,5a_priority_higher,5b_priority_tie,6_other,failure_ids,note
+baseline (gpt-6-luna) [주 비교],20,0,0,0,0,0,0,0,0,,주 오류 기준 집계
+baseline_local (qwen3:4b) [보조],20,2,0,2,0,0,0,0,0,EVAL_027;EVAL_047,주 오류 기준. 보조 오류 4_low_info 1건(EVAL_027)
+improved ig_base_v1 [Dev 참고],20,1,0,0,0,0,1,0,0,EVAL_012,IG 선택으로 고칠 수 없는 유형(5a)
